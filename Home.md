@@ -15,10 +15,8 @@ Installation Guide:
 
 5. Wait untill the setup is done by the bat file.
 
-6. When the setup is done, open the "config.json" file with your editor.
-![The config file](http://imgur.com/a/hetkT)
+6. When the setup is done, open the "config.json" file with your editor.(http://imgur.com/a/hetkT)
 
 7. Add the info in the config file so that it will work for you and save the file.
 
-8. Open now the "launch.bat" file and your bot will be online!
-![Your console](http://imgur.com/a/b1NUD)
+8. Open now the "launch.bat" file and your bot will be online!(http://imgur.com/a/b1NUD)
